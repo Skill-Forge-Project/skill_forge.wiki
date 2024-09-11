@@ -27,7 +27,7 @@ def sum_numbers(first_number, second_number):
 print(sum_numbers(2, 8)) # 10
 ```
 
-
+More about functions: [https://www.programiz.com/python-programming/function](https://www.programiz.com/python-programming/function)
 ---
 
 ## So how we can submit our solution?
